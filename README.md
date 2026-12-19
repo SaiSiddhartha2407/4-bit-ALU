@@ -53,7 +53,7 @@ The Verilog testbench was used to verify all eight operations.
 
 ### Simulation Waveform
 
-![Simulation Waveform](SIMULATION/WAVEFORM.JPEG)
+![Simulation Waveform](SIMULATION/WAVEFORM.jpeg)
 
 The waveform shows the input operands, opcode and corresponding ALU outputs during simulation.
 
@@ -63,13 +63,13 @@ The design was synthesized using Xilinx Vivado 2022.2.
 
 ### RTL Schematic
 
-![4-bit ALU RTL Schematic](SYNTHESIS/RTL_SCHEMATIC.JPEG)
+![4-bit ALU RTL Schematic](SYNTHESIS/RTL_SCHEMATIC.jpeg)
 
 The RTL schematic represents the hardware structure inferred from the Verilog code before technology mapping.
 
 ### Synthesized Design
 
-![4-bit ALU Synthesized Design](SYNTHESIS/SYNTHESIZED_DESIGN.JPEG)
+![4-bit ALU Synthesized Design](SYNTHESIS/SYNTHESIZED_DESIGN.jpeg)
 
 The synthesized design shows the hardware implementation after synthesis and technology mapping.
 
